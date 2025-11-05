@@ -1,4 +1,4 @@
-ficha1 = input("Dime la ficha: ")
+ficha1 = input("dime la ficha: ")
 ficha2 = input("Dime otra: ")
 def encaja(ficha1,ficha2):
     ficha1 = ficha1.split(',')

@@ -1,5 +1,5 @@
 lista = [(1,1,1,3,5,1,1,3,3)]
-def empaquetar(lista):
+def Empaquetar(lista):
     numeros = lista[0]
     resultado = []
     actual = numeros[0]
@@ -13,4 +13,4 @@ def empaquetar(lista):
             contador = 1
     resultado.append((actual, contador))
     print(resultado)
-empaquetar(lista)
+Empaquetar(lista)

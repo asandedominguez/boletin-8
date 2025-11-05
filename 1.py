@@ -1,4 +1,4 @@
-lista = input("Dame una tupla: ")
+lista = input("dame una tupla: ")
 def orden(lista):
     lista = lista.split(',')
     for i in range(len(lista) - 1):

@@ -1,4 +1,4 @@
-lista = [("Sande", "Adrian", "D")]
+lista = [("sande", "adrian", "D")]
 nueva_lista = []
 def orden(lista,nueva_lista):
     for apellido, nombre, inicial in lista:

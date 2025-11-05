@@ -8,7 +8,7 @@ def numeros (n):
     return True
 for n in lista:
     if numeros(n):
-        print(f"{n} primo ")
+        print(f"{n} es primo ")
     else:
         print(f"{n} no es primo")
 numeros(lista)

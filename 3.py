@@ -1,4 +1,4 @@
-nombres = ("marta","alan","carlos")
+nombres = ("Marta","alan","carlos")
 def mensaje (nombres):
     for nombre in nombres:
         print(f"Estimado don/doña {nombre}")
